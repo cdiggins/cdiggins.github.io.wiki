@@ -28,6 +28,9 @@ Mapping between color spaces is often presented rather naively, and many incorre
 * https://stackoverflow.com/questions/1168260/algorithm-for-generating-unique-colors
 * https://stackoverflow.com/questions/773226/generate-unique-colours
 * https://stackoverflow.com/questions/309149/generate-distinctly-different-rgb-colors-in-graphs
+* https://stackoverflow.com/questions/15282580/how-to-generate-a-number-of-most-distinctive-colors-in-r
+* https://stackoverflow.com/questions/65013406/how-to-generate-30-distinct-colors-that-are-color-blind-friendly
+* https://stackoverflow.com/questions/43044/algorithm-to-randomly-generate-an-aesthetically-pleasing-color-palette
 
 ## Stack Overflow Question on Converting Colors
 
