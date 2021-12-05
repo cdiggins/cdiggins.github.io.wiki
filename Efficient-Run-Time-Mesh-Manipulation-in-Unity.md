@@ -18,4 +18,4 @@ There are a lot of caveats w.r.t. using C# in Unity when using the Burst compile
 
 I hope that I can find a way to abstract those details away. Today Modern Unity supports [.NET Standard 2.1](https://docs.unity3d.com/2021.2/Documentation/Manual/dotnetProfileSupport.html) which offers [Span](https://devblogs.microsoft.com/dotnet/announcing-net-standard-2-1/). 
 
-I suspect that a code transformation step may be inevitable. Burst does not know anything about C# intrinsics and is hard-coded to a particular math library. This may be a good first task for [Plato](https://github.com/cdiggins/plato)
+I suspect that a code transformation step may be inevitable. Burst does not know anything about C# intrinsics and is hard-coded to a particular math library. This may be a good first task for the [Plato programming language](https://github.com/cdiggins/plato).
