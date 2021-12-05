@@ -12,7 +12,10 @@ For more resources on the Unity Job System and Burst see:
 * https://docs.unity3d.com/Packages/com.unity.burst@1.6/manual/index.html - Burst Documentation
 * https://docs.unity3d.com/ScriptReference/Mesh.html - Mesh API Reference
 * https://docs.unity3d.com/Packages/com.unity.entities@0.17/manual/ecs_generic_jobs.html - Generic Jobs in ECS
+* https://github.com/Unity-Technologies/Unity.Mathematics - Unity Mathematics library
 
 There are a lot of caveats w.r.t. using C# in Unity when using the Burst compiler and the ECS job system. I hope that I can find a way to abstract those details away. 
 
+Today Modern Unity supports [.NET Standard 2.1](https://docs.unity3d.com/2021.2/Documentation/Manual/dotnetProfileSupport.html) which offers [Span](https://devblogs.microsoft.com/dotnet/announcing-net-standard-2-1/). It would be nice to be able to write more idiomatic and modern C#.
 
+I suspect that a code transformation step may be inevitable. Burst does not know anything about C# intrinsics and is hard-coded to a particular math library. 
