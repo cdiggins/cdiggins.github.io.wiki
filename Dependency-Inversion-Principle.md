@@ -2,5 +2,6 @@ The dependency inversion principle is sometimes summarized as "Depend upon abstr
 
 The more elaborate definition is:
 
-A. HIGH LEVEL MODULES SHOULD NOT DEPEND UPON LOW LEVEL MODULES. BOTH SHOULD DEPEND UPON ABSTRACTIONS. 
-B. ABSTRACTIONS SHOULD NOT DEPEND UPON DETAILS. DETAILS SHOULD DEPEND UPON ABSTRACTIONS.
+1. High level modules should not depend upon low level modules. Both should depend upon abstractions.
+1. Abstractions should not depend upon details. Details should depend upon abstractions.
+
