@@ -1,6 +1,6 @@
 An interesting problem for Unity is how to update a mesh at run-time efficiently.
 
-There are many threads related to this:
+There are many threads related to this, here are a couple:
 * https://forum.unity.com/threads/allow-setting-mesh-arrays-with-nativearrays.536736/#post-3542330
 * https://forum.unity.com/threads/nativearray-and-mesh.522951/#post-3839548
 
@@ -13,6 +13,7 @@ For more resources on the Unity Job System and Burst see:
 * [Mesh API Reference](https://docs.unity3d.com/ScriptReference/Mesh.html)
 * [Unity Mathematics library for Burst](https://github.com/Unity-Technologies/Unity.Mathematics)
 * [Unity gltFast library](https://github.com/atteneder/glTFast/tree/main/Runtime/Scripts), for efficient run-time asset serialization from GLTF in Unity
+* [Vertex Animation Demo](https://github.com/keijiro/VertexAnimationJob)
 
 There are a lot of caveats w.r.t. using C# in Unity when using the Burst compiler and the ECS job system. It would be nice to be able to write more idiomatic and modern C#. 
 
