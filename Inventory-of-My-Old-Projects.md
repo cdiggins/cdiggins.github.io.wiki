@@ -29,7 +29,7 @@
 * https://code.google.com/archive/p/functional-lists/
 * https://www.artima.com/weblogs/viewpost.jsp?thread=92938
 
-# Blogs and Articles
+# Books, Blogs, and Articles
 
 * https://scholar.google.ca/citations?user=z5J10EcAAAAJ&hl=en&oi=ao
 * https://www.artima.com/weblogs/index.jsp?blogger=cdiggins
@@ -38,6 +38,7 @@
 * https://www.linkedin.com/in/cdiggins/detail/recent-activity/posts/
 * https://www.oreilly.com/pub/au/2336
 * https://www.drdobbs.com/sitesearch?sort=publishDate+desc&queryText=diggins&type=site
+* https://medium.com/@cdiggins
 
 # Social Media 
 
